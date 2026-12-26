@@ -42,7 +42,7 @@ function Header() {
     },
     {
       icon: <FaLinkedin className="w-6 h-6" />,
-      href: "https://www.linkedin.com/in/LEKKALA-BHASKAR",
+      href: "https://www.linkedin.com/in/lekkala-bhaskar/",
       bg: "bg-[#0A66C2]",
       hover: "hover:bg-[#004182]",
       border: "border-[#0A66C2] hover:border-[#004182]",
@@ -139,7 +139,7 @@ function Header() {
               <div className="w-full h-full rounded-full overflow-hidden border-2 border-white/30">
                 <img
                   src={profilePhoto}
-                  alt="Lekkala Bhaskar"
+                  alt="Bhaskar Lekkala"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -153,7 +153,7 @@ function Header() {
             transition={{ duration: 0.9, ease: "easeOut", delay: 0.4 }}
             className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold mb-5 text-transparent bg-clip-text bg-gradient-to-r from-[#00ff87] via-[#60efff] to-[#00ff87] animate-gradient-x"
           >
-            LEKKALA BHASKAR
+            BHASKAR LEKKALA
           </motion.h1>
 
           <motion.p
@@ -162,7 +162,7 @@ function Header() {
             transition={{ delay: 0.6, duration: 0.9 }}
             className="text-lg sm:text-xl md:text-2xl text-white/90 mb-6 max-w-3xl mx-auto font-medium"
           >
-            B.Tech Computer Science Student & Full Stack Developer
+            Software Engineer | Full-Stack &amp; Applied AI
           </motion.p>
 
           <motion.p
@@ -171,7 +171,7 @@ function Header() {
             transition={{ delay: 0.8, duration: 0.9 }}
             className="text-base sm:text-lg text-white/70 mb-12 max-w-3xl mx-auto leading-relaxed"
           >
-            Building innovative digital solutions with clean code and cutting-edge technologies
+            Building production web applications, real-time computer vision, and intelligent workflows with React, Node.js, and Python.
           </motion.p>
 
           <motion.div

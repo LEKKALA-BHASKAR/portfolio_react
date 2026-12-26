@@ -1,5 +1,15 @@
 const experiences = [
   {
+    title: "Blue Cloud Softech Solutions Ltd.",
+    role: "Software Engineer · July 2026 – Present · Hyderabad",
+    description: "Develop production web applications and applied AI services, including real-time video monitoring and analytics dashboards. Build REST APIs, integrate computer vision inference pipelines, and deploy reliable services across Linux and Windows environments.",
+  },
+  {
+    title: "Blue Cloud Softech Solutions Ltd.",
+    role: "Software Engineering Intern · December 2025 – June 2026 · Hyderabad",
+    description: "Built a grievance management workflow with AI-assisted text categorization, review and resolution features, audit logging, automated notifications, and database indexing and pagination.",
+  },
+  {
     title: "iNeuron Intelligence Pvt Ltd",
     role: "Internship – QuizApp Development",
     description: "Contributed to a QuizApp using HTML, CSS, JavaScript, and TypeScript. Implemented interactive features and dynamic quiz functionalities.",

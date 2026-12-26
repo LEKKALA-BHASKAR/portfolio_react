@@ -11,7 +11,7 @@ function Footer() {
           viewport={{ once: true }}
           className="text-white text-lg font-semibold mb-4 sm:mb-0"
         >
-          © 2025 LEKKALA BHASKAR
+          © {new Date().getFullYear()} BHASKAR LEKKALA
         </motion.p>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -28,7 +28,7 @@ function Footer() {
             <FaGithub className="w-10 h-10" />
           </a>
           <a
-            href="https://www.linkedin.com/in/LEKKALA-BHASKAR"
+            href="https://www.linkedin.com/in/lekkala-bhaskar/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-white hover:text-gray-300 transition-colors"

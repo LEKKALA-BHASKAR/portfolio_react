@@ -4,6 +4,30 @@ import { motion } from 'framer-motion';
 function Projects() {
   const projects = [
     {
+      title: "AI Email & Document Automation",
+      description: "Built an end-to-end email processing workflow using Python, LLM APIs, RAG and multilingual OCR, with automated routing, draft responses and human review.",
+      category: "Applied AI · Professional case study",
+      image: null,
+      github: null,
+      live: null
+    },
+    {
+      title: "Real-Time Video Analytics",
+      description: "Developed GPU-accelerated object detection and tracking with YOLO, PyTorch and ByteTrack, integrated into a React and Node.js monitoring application.",
+      category: "Computer vision · Professional case study",
+      image: null,
+      github: null,
+      live: null
+    },
+    {
+      title: "Multilingual Document Processing",
+      description: "Built OCR and information extraction workflows for English, Hindi and Telugu documents, using Python and asynchronous processing for higher throughput.",
+      category: "Document AI · Professional case study",
+      image: null,
+      github: null,
+      live: null
+    },
+    {
       title: "Android Development",
       description: "Mobile app development project",
       image: "https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?auto=format&fit=crop&w=800",
@@ -21,8 +45,8 @@ function Projects() {
       title: "Portfolio Website",
       description: "Personal portfolio showcase",
       image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800",
-      github: null,
-      live: "https://profile-overview.vercel.app/"
+      github: "https://github.com/LEKKALA-BHASKAR/portfolio_react",
+      live: "https://portfoliobhaskar.vercel.app/"
     },
     {
       title: "Intern Management",
@@ -90,11 +114,17 @@ function Projects() {
               className="glass-effect rounded-2xl overflow-hidden card-hover"
             >
               <div className="relative group">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-48 object-cover"
-                />
+                {project.image ? (
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="w-full h-48 object-cover"
+                  />
+                ) : (
+                  <div className="h-48 w-full bg-gradient-to-br from-indigo-900 via-blue-800 to-cyan-700 flex items-center justify-center p-6 text-center">
+                    <span className="text-white text-lg font-semibold">{project.category}</span>
+                  </div>
+                )}
                 <div className="absolute inset-0 bg-black-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-start p-6">
                   <div className="flex space-x-4">
                     {project.github && (

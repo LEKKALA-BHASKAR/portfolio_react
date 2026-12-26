@@ -13,10 +13,10 @@ function App() {
       <Navbar />
       <Header />
       <About />
-      <Certifications /> 
       <Experience/>
-      <GitHubStats />
       <Projects />
+      <Certifications />
+      <GitHubStats />
       <Footer />
     </div>
   );

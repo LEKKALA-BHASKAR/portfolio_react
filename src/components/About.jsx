@@ -3,9 +3,10 @@ import { motion } from 'framer-motion';
 
 function About() {
   const skills = [
-    'React.js', 'MongoDB', 'Node.js', 'Express.js', 'Python', 
-    'JavaScript', 'HTML/CSS', 'Git', 'SQL', 'Java', 'Tailwind CSS',
-    'REST APIs', 'Redux', 'DSA'
+    'React.js', 'Node.js', 'Express.js', 'Python', 'TypeScript',
+    'JavaScript', 'PostgreSQL', 'MongoDB', 'REST APIs', 'Tailwind CSS',
+    'PyTorch', 'YOLO', 'OpenCV', 'ByteTrack', 'LLM APIs', 'RAG', 'OCR',
+    'Docker', 'AWS S3', 'GitHub Actions'
   ];
 
   const container = {
@@ -57,7 +58,7 @@ function About() {
             transition={{ delay: 0.4 }}
             className="text-lg text-gray-600 max-w-2xl mx-auto"
           >
-            My journey in web development and passion for creating impactful solutions
+            Full-stack development, production AI systems, and real-world engineering
           </motion.p>
         </div>
 
@@ -85,11 +86,10 @@ function About() {
               <h2 className="text-2xl font-bold ml-4 text-gray-800">Profile</h2>
             </div>
             <p className="text-gray-700 leading-relaxed font-medium relative">
-              Full-stack developer specializing in the MERN stack with expertise in building 
-              scalable web applications. Strong problem-solving skills with a focus on 
-              clean, efficient code. Experience in REST APIs, authentication systems, 
-              and responsive UI design. Passionate about continuous learning and 
-              implementing modern development practices.
+              Software Engineer based in Hyderabad, building production full-stack web applications and
+              applied AI systems end to end. My experience spans React interfaces, Node.js and Python services,
+              REST APIs, computer vision, retrieval-augmented generation, and multilingual document processing.
+              I enjoy turning complex requirements into reliable, maintainable software.
             </p>
             
             <div className="mt-6 pt-6 border-t border-gray-100/50 flex items-center">
@@ -98,7 +98,7 @@ function About() {
                 <div className="w-8 h-8 rounded-full bg-gradient-to-br from-blue-400 to-cyan-500"></div>
                 <div className="w-8 h-8 rounded-full bg-gradient-to-br from-purple-400 to-indigo-500"></div>
               </div>
-              <span className="ml-3 text-sm text-gray-500">Tech enthusiast</span>
+              <span className="ml-3 text-sm text-gray-500">Full-stack &amp; applied AI</span>
             </div>
           </motion.div>
 
@@ -143,7 +143,7 @@ function About() {
             <div className="mt-6 pt-6 border-t border-gray-100/50">
               <div className="flex items-center">
                 <div className="w-2 h-2 rounded-full bg-teal-500 mr-2"></div>
-                <span className="text-sm text-gray-500">Currently learning advanced backend concepts</span>
+                <span className="text-sm text-gray-500">Hands-on from interface to deployment</span>
               </div>
             </div>
           </motion.div>
@@ -176,18 +176,18 @@ function About() {
               
               <div className="relative pl-10 pb-6">
                 <div className="absolute left-5 top-1 w-3 h-3 rounded-full bg-indigo-500 border-4 border-indigo-100"></div>
-                <h3 className="text-lg font-semibold text-gray-800">B.Tech Computer Science</h3>
-                <p className="text-blue-600 font-medium">Annamacharya Institute Of Technology</p>
-                <p className="text-gray-500 text-sm mt-1">2022 - 2026</p>
-                <p className="text-gray-600 mt-2">Currently pursuing degree with focus on software engineering principles and web technologies.</p>
+                <h3 className="text-lg font-semibold text-gray-800">B.Tech in Computer Science and Engineering</h3>
+                <p className="text-blue-600 font-medium">Annamacharya Institute of Technology &amp; Sciences, Tirupati</p>
+                <p className="text-gray-500 text-sm mt-1">2022 – 2026</p>
+                <p className="text-gray-600 mt-2">Graduated in 2026 · CGPA 8.04/10. Coursework and projects in software engineering, algorithms, and web technologies.</p>
               </div>
               
               <div className="relative pl-10">
                 <div className="absolute left-5 top-1 w-3 h-3 rounded-full bg-blue-500 border-4 border-blue-100"></div>
-                <h3 className="text-lg font-semibold text-gray-800">Freelance Weborium Agency</h3>
-                <p className="text-blue-600 font-medium">Co-Founder & Developer</p>
-                <p className="text-gray-500 text-sm mt-1">2024 - Present</p>
-                <p className="text-gray-600 mt-2">Built and delivered custom web solutions for clients while managing projects and teams.</p>
+                <h3 className="text-lg font-semibold text-gray-800">Software Engineering</h3>
+                <p className="text-blue-600 font-medium">Blue Cloud Softech Solutions Ltd.</p>
+                <p className="text-gray-500 text-sm mt-1">December 2025 – Present</p>
+                <p className="text-gray-600 mt-2">Software engineering internship followed by a full-time Software Engineer role.</p>
               </div>
             </div>
           </motion.div>
