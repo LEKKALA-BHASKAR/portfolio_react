@@ -1,0 +1,171 @@
+export const profile = {
+  name: 'Bhaskar Lekkala',
+  location: 'Hyderabad, India',
+  github: 'https://github.com/LEKKALA-BHASKAR',
+  linkedin: 'https://www.linkedin.com/in/lekkala-bhaskar/',
+  email: 'mailto:bassnaidu1242@gmail.com',
+  instagram: 'https://www.instagram.com/bhas_kar_18/',
+  twitter: 'https://x.com/bhas_kar_18',
+}
+
+export const experience = [
+  {
+    role: 'Software Engineer',
+    company: 'Blue Cloud Softech Solutions Ltd.',
+    period: 'Jul 2026 – Present',
+    type: 'Full-time',
+    location: 'Hyderabad, India',
+    description: 'Building production web applications and applied AI services, from responsive interfaces to real-time backend and inference pipelines.',
+    points: [
+      'Develop real-time video monitoring and analytics interfaces, APIs and backend services.',
+      'Integrate computer vision inference and event workflows into production applications.',
+      'Deploy and configure software across Linux and Windows environments.',
+    ],
+    skills: ['React', 'Node.js', 'Python', 'Computer vision'],
+  },
+  {
+    role: 'Software Engineering Intern',
+    company: 'Blue Cloud Softech Solutions Ltd.',
+    period: 'Dec 2025 – Jun 2026',
+    type: 'Internship',
+    location: 'Hyderabad, India',
+    description: 'Contributed full-stack features to an AI-assisted grievance management product.',
+    points: [
+      'Implemented classification, review and resolution workflows with audit logging.',
+      'Built automated notifications and improved database query performance using indexing and pagination.',
+    ],
+    skills: ['REST APIs', 'SQL', 'AI workflows'],
+  },
+  {
+    role: 'Co-Founder & Front-End Developer Team Lead',
+    company: 'Weborium',
+    type: 'Freelance experience',
+    description: 'Led frontend development and collaborated with clients on web projects for small businesses.',
+    link: 'https://weborium.vercel.app/',
+  },
+  {
+    role: 'Early engineering internships',
+    company: 'iNeuron Intelligence, Innovate Intern!, IISPPR',
+    type: 'Internships',
+    description: 'Developed a quiz application, Python solutions, and responsive React interfaces; practiced version control and collaborative development.',
+    links: [
+      { label: 'QuizApp project', href: 'https://github.com/LEKKALA-BHASKAR/Quiz-App' },
+      { label: 'Intern management project', href: 'https://github.com/codebyviral/iisppr-intern-management' },
+    ],
+  },
+]
+
+export const projects = [
+  {
+    title: 'AI Email & Document Automation',
+    summary: 'An end-to-end intelligent inbox workflow that combines LLM-powered categorization, RAG, multilingual OCR and human review.',
+    category: 'Applied AI',
+    visual: 'automation',
+    type: 'Professional case study',
+    featured: true,
+    tags: ['Python', 'LLM APIs', 'RAG', 'OCR'],
+  },
+  {
+    title: 'Real-Time Video Analytics',
+    summary: 'GPU-accelerated detection and tracking integrated into an operations dashboard for actionable analytics and event alerts.',
+    category: 'Applied AI',
+    visual: 'vision',
+    type: 'Professional case study',
+    featured: true,
+    tags: ['YOLO', 'PyTorch', 'ByteTrack', 'React'],
+  },
+  {
+    title: 'Multilingual Document Processing',
+    summary: 'OCR and information extraction pipelines for English, Hindi and Telugu documents, with asynchronous processing.',
+    category: 'Applied AI',
+    visual: 'document',
+    type: 'Professional case study',
+    featured: true,
+    tags: ['Python', 'OCR', 'RabbitMQ', 'Kafka'],
+  },
+  {
+    title: 'Attendance Tracker',
+    summary: 'A web application for tracking attendance and presenting essential attendance details clearly.',
+    category: 'Web & apps',
+    image: '/img/image.png',
+    visual: 'tracker',
+    type: 'Public project',
+    featured: true,
+    tags: ['JavaScript', 'Web app'],
+    live: 'https://make75.vercel.app',
+  },
+  {
+    title: 'Moto Lab Pit Shop',
+    summary: 'An e-commerce frontend with a dedicated storefront experience.',
+    category: 'Web & apps',
+    image: '/img/MotoLab.png',
+    visual: 'shop',
+    type: 'Public project',
+    featured: true,
+    tags: ['Frontend', 'E-commerce'],
+    live: 'https://motolabpitshop-web-frontend.vercel.app/',
+  },
+  {
+    title: 'Seminar Hall Booking System',
+    summary: 'A web-based system for organizing seminar hall reservations.',
+    category: 'Web & apps',
+    visual: 'booking',
+    type: 'Public project',
+    featured: true,
+    tags: ['JavaScript', 'Web app'],
+    live: 'https://seminar-hall-booking-system-qall.vercel.app',
+  },
+  {
+    title: 'Android Development',
+    summary: 'A mobile app development project exploring the fundamentals of Android software.',
+    category: 'Web & apps', visual: 'app', type: 'Public project', tags: ['Android'],
+    github: 'https://github.com/LEKKALA-BHASKAR',
+  },
+  {
+    title: 'Portfolio Website',
+    summary: 'A responsive personal portfolio and project showcase.',
+    category: 'Web & apps', visual: 'portfolio', type: 'Public project', tags: ['React', 'Vite'],
+    github: 'https://github.com/LEKKALA-BHASKAR/portfolio_react', live: 'https://portfoliobhaskar.vercel.app/',
+  },
+  {
+    title: 'Intern Management',
+    summary: 'Responsive web interfaces for an internship management system.',
+    category: 'Web & apps', visual: 'tracker', type: 'Public project', tags: ['React', 'Tailwind CSS'],
+    github: 'https://github.com/codebyviral/iisppr-intern-management', live: 'https://scaleindia.org.in',
+  },
+  {
+    title: 'Quiz App',
+    summary: 'An interactive online quiz application built with web technologies.',
+    category: 'Web & apps', visual: 'app', type: 'Public project', tags: ['JavaScript', 'TypeScript'],
+    github: 'https://github.com/LEKKALA-BHASKAR/Quiz-App', live: 'https://quiz-app-green-gamma.vercel.app',
+  },
+  {
+    title: 'Fortune Multi Services',
+    summary: 'A public business website developed through Weborium.',
+    category: 'Web & apps', image: '/img/FMS.png', visual: 'portfolio', type: 'Public project', tags: ['Frontend'],
+    live: 'https://fortunemultiservices.in',
+  },
+  {
+    title: 'Varahi Eco Green',
+    summary: 'A responsive website for an eco-friendly business.',
+    category: 'Web & apps', image: '/img/VEG.png', visual: 'portfolio', type: 'Public project', tags: ['TypeScript', 'Frontend'],
+    live: 'https://varahiecogreen.vercel.app',
+  },
+]
+
+export const skillGroups = [
+  { title: 'Full-stack engineering', icon: 'code', skills: ['React.js', 'TypeScript', 'JavaScript', 'Node.js', 'Express.js', 'Tailwind CSS', 'REST APIs'] },
+  { title: 'Applied AI & vision', icon: 'ai', skills: ['Python', 'PyTorch', 'YOLO', 'OpenCV', 'ByteTrack', 'LLM APIs', 'RAG', 'OCR'] },
+  { title: 'Data & deployment', icon: 'data', skills: ['PostgreSQL', 'MongoDB', 'SQL', 'Docker', 'AWS S3', 'GitHub Actions', 'Linux'] },
+]
+
+export const credentials = [
+  { title: 'Software Engineer', issuer: 'HackerRank', date: '2024', href: 'https://www.hackerrank.com/certificates/e976910fa4cf' },
+  { title: 'React Development', issuer: 'Tech Grow', date: '2024', href: 'https://drive.google.com/file/d/1fJ5psxsh49IFi_7gWVH8mev0unt1-p2n/view?usp=drive_link' },
+  { title: 'Internship', issuer: 'iNeuron Intelligence Pvt Ltd', date: '2024', href: 'https://www.linkedin.com/posts/lekkala-bhaskar_ineuron-intelligence-pvt-ltd-internship-activity-7258459600721440769-ck3j' },
+  { title: 'Python Problem Solving', issuer: 'HackerRank', date: '2023', href: 'https://www.hackerrank.com/certificates/iframe/67f76da0c4f6' },
+  { title: 'Java Programming', issuer: 'HackerRank', date: '2023', href: 'https://www.hackerrank.com/certificates/iframe/d8f03edc02ae' },
+  { title: 'Analyzing Data with Python', issuer: 'edX', date: '2023', href: 'https://courses.edx.org/certificates/d6dc43c7eda0481696788f0ef711e5f3' },
+  { title: 'C++ Programming', issuer: 'edX', date: '2023', href: 'https://courses.edx.org/certificates/e56cf3a1b85c46e085c1a73de1b1a0b5' },
+  { title: 'Android App Development', issuer: 'Android Studio', date: '2023', href: 'https://drive.google.com/file/d/1bXtkUI6ZwK7911EoWUd0xtx69x_SLoot/view' },
+]
